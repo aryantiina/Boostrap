@@ -1,0 +1,97 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #faf9f6; /* soft beige */
+  color: #333;
+}
+
+/* Navbar */
+.navbar {
+  background: linear-gradient(90deg, #bde0fe, #a2d2ff);
+}
+.navbar-brand {
+  font-weight: bold;
+  color: #023047 !important;
+}
+.nav-link {
+  color: #023047 !important;
+  transition: 0.3s;
+}
+.nav-link:hover {
+  color: #219ebc !important;
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(to right, #caf0f8, #edf6f9);
+  padding: 100px 0;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.hero h1 {
+  font-weight: 700;
+  color: #023047;
+}
+.hero p {
+  color: #457b9d;
+  font-size: 1.1rem;
+}
+.hero .btn {
+  background-color: #219ebc;
+  border: none;
+  transition: 0.3s;
+}
+.hero .btn:hover {
+  background-color: #48cae4;
+}
+
+/* Cards */
+.card {
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: 0.3s ease;
+  background-color: #ffffff;
+}
+.card:hover {
+  transform: translateY(-5px);
+}
+.card-title {
+  color: #023047;
+  font-weight: 600;
+}
+.card-text {
+  color: #495057;
+}
+
+/* Footer */
+footer {
+  background-color: #a2d2ff;
+  color: #023047;
+  padding: 20px 0;
+  text-align: center;
+  font-weight: 500;
+}
+
+/* Contact Form */
+form .form-control {
+  border-radius: 10px;
+  border: 1px solid #a8dadc;
+  padding: 10px 15px;
+}
+form .form-control:focus {
+  border-color: #48cae4;
+  box-shadow: 0 0 6px rgba(72, 202, 228, 0.4);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2rem;
+  }
+  .hero p {
+    font-size: 1rem;
+  }
+}
